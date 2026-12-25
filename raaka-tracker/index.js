@@ -789,6 +789,7 @@ async function trackInterest() {
     );
 
     console.log("");
+process.exitcode = 1;
   } finally {
     if (browser) {
       await browser.close();

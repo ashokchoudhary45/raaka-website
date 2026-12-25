@@ -2,8 +2,8 @@ name: RAAKA BookMyShow Tracker
 
 on:
   schedule:
-    # Runs daily at 10:00 AM IST (04:30 UTC)
-    - cron: "30 4 * * *"
+    # Runs daily at 10:00 AM IST (02:30 UTC)
+    - cron: "30 2 * * *"
 
   workflow_dispatch:
 
